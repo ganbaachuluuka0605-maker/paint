@@ -287,7 +287,7 @@ namespace shape1
                 }
             }
 
-            // Бүх улаан цэгүүд
+            // Бүх var shape in shapes болгов
             foreach (var shape in shapes)
             {
                 foreach (Point pt in shape.Points)
