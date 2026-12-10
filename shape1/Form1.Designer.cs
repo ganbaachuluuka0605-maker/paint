@@ -17,10 +17,16 @@ namespace shape1
 
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(880, 580);
-            this.Text = "Цэгүүдийг шугамаар холбох";
+            SuspendLayout();
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(880, 580);
+            Name = "Form1";
+            Text = "Г. Чулуунчимэг";
+            ResumeLayout(false);
         }
     }
 }
